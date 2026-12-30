@@ -2,11 +2,9 @@
 
 ## About
 
-- Mathematics and Computer Science student at New York University's College of Arts and Science (Class of 2029).
-- Co-author of “Self-Convolutions of Generalized Narayana Numbers” in The Fibonacci Quarterly.
-- Interested in mathematical modeling, data analysis, software and assistive technology. My projects include RepRepo, HPC energy and carbon-emission modeling, SafeStep and accessible shopping research.
-- Experience in AI and data applications at Yanfeng and project management at SAIC Motor.
-- Volunteer with the VIP Blind and Visually Impaired Program since September 2023.
+Hi, I am a Mathematics and Computer Science student at New York University's College of Arts and Science. I enjoy using mathematical modeling, data analysis and code to solve real problems, from forecasting the environmental impact of high-performance computing to building assistive technology for visually impaired people.
+
+I co-authored a paper on generalized Narayana numbers in The Fibonacci Quarterly, and I've worked on AI/data applications and project management in the automotive industry at Yanfeng and SAIC Motor. Outside class, I've volunteered with blind and visually impaired communities for three years.
 
 ## Projects and research
 
