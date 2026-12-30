@@ -2,7 +2,7 @@
 
 ## About
 
-Hi, I am a Mathematics and Computer Science student at New York University's College of Arts and Science. I enjoy using mathematical modeling, data analysis and code to solve real problems, from forecasting the environmental impact of high-performance computing to building assistive technology for visually impaired people.
+Hi, I am a Mathematics and Computer Science student at New York University's College of Arts and Science. I enjoy using mathematical modeling, data analysis and code to solve real problems, from forecasting the environmental impact of high-performance computing to building assistive technology for visually impaired people. Most recently, our team built RepRepo for Kiroween 2026. I developed its browser-based workout history using Git so users can compare sessions while keeping camera footage on their own devices.
 
 I co-authored a paper on generalized Narayana numbers in The Fibonacci Quarterly, and I've worked on AI/data applications and project management in the automotive industry at Yanfeng and SAIC Motor. Outside class, I've volunteered with blind and visually impaired communities for three years.
 
