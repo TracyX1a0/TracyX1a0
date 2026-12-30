@@ -14,7 +14,7 @@ I've worked on AI and data applications at Yanfeng and project management at SAI
 
 ### [RepRepo — AI Fitness Coach](https://github.com/TracyX1a0/RepRepo)
 
-*Kiroween*
+*2026 Kiroween*
 
 A browser-based AI fitness coach with form checks, spoken feedback and Git-backed workout history.
 
