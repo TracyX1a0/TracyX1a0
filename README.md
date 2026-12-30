@@ -4,7 +4,7 @@ I study Mathematics and Computer Science at New York University, where I expect 
 
 I work on browser applications, mathematical modeling and accessible devices.
 
-## RepRepo — Workout history for an AI fitness coach
+## RepRepo — Workout History for an AI Fitness Coach
 
 *Software engineering*
 
@@ -18,13 +18,23 @@ For Kiroween 2026, our three-person team built a workout coach that checks form 
 
 *Mathematics*
 
-I identified coefficient patterns in a special case of a recurrence. Working with Greg Dresden and Guanzhang Zhou, I helped extend a self-convolution identity from the classical Narayana sequence to the general k-step family. My earlier Pioneer paper explores how the coefficients in polynomial expansions relate to recursive sequences.
+I identified coefficient patterns in a special case of a recurrence. Working with Greg Dresden and Guanzhang Zhou, I helped extend a self-convolution identity from the classical Narayana sequence to the general k-step family.
 
 **Skills**  Recurrence relations, combinatorics
 
-[Manuscript](projects/Narayana-Self-Convolutions.pdf) &nbsp; / &nbsp; [Pioneer report](projects/Pioneer-Mathematics.pdf)
+[Research manuscript](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/Narayana-Self-Convolutions.pdf)
 
-## Electricity demand and carbon emissions
+## The Exploration into the Coefficient Patterns of Different Recursive Equations
+
+*Pioneer · Mathematics*
+
+I studied how coefficients in polynomial expansions follow recurrence relations. Starting with Fibonacci numbers and the golden ratio, I extended the analysis to the Narayana and Tribonacci sequences and used mathematical induction to prove the patterns I found.
+
+**Skills**  Mathematica, mathematical induction, recurrence relations
+
+[Pioneer research paper](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/Pioneer-Mathematics.pdf)
+
+## Environmental Impact Analysis of High-Performance Computing
 
 *HiMCM 2024*
 
@@ -32,19 +42,19 @@ Our team modeled electricity demand from data centers, AI and cryptocurrency. I 
 
 **Skills**  Exponential growth, scenario analysis, Google Colab
 
-[Team report](projects/HiMCM-Electricity-Demand.pdf)
+[Team report](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/HiMCM-Electricity-Demand.pdf)
 
-## SafeStep
+## Ultrasonic Obstacle-Detection Device
 
-*Accessible design*
+*SafeStep · Accessible design*
 
 I built a wearable prototype that translates distance readings into sound and vibration for users with visual impairments. I designed and printed the enclosure, programmed the alerts and investigated unreliable button input. I proposed a 50-millisecond delay in the button logic and revised the fit and wiring of the enclosure.
 
 **Skills**  Ultrasonic sensing, Scratch, 3D printing
 
-[Design report](projects/SafeStep-Design.pdf) &nbsp; / &nbsp; [Circuit test](projects/SafeStep-Function.mp4) &nbsp; / &nbsp; [Wearable demonstration](projects/SafeStep-Device.mp4)
+[Design report](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/SafeStep-Design.pdf) &nbsp; / &nbsp; [Circuit test](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/SafeStep-Function.mp4) &nbsp; / &nbsp; [Wearable demonstration](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/SafeStep-Device.mp4)
 
-## Sensory marketing for accessible shopping
+## The Role of Sensory Marketing in Enhancing the Shopping Experience of People with Disabilities
 
 *China Thinks Big*
 
@@ -52,24 +62,24 @@ I helped design a survey on shopping experiences for people with disabilities. O
 
 **Skills**  Survey design, data interpretation
 
-[Survey report](projects/CTB-Sensory-Marketing.pdf)
+[Survey report](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/CTB-Sensory-Marketing.pdf)
 
-## Pay and news credibility
+## Causal Inference between Low Salaries and Fake News
 
-*Statistical research*
+*Yuanpei Young Scholars Program · Statistical research*
 
-I used regression in R to study pay and news credibility at ten media companies. The association was weak, and the small sample limited what I could conclude about causality.
+I used regression in R to examine whether lower salaries were associated with a higher prevalence of fake news across ten media companies. The association was weak and statistically insignificant. The small sample and possible confounding factors limited causal interpretation.
 
 **Skills**  R, regression, observational data
 
-[Research report](projects/Salaries-and-News-Credibility.pdf)
+[Research report](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/Salaries-and-News-Credibility.pdf)
 
-## Data science and Latin dance
+## Combination of Data Science and Latin Dance
 
 *Computing*
 
-I used simulated observations to explore Latin dance in an AI-assisted Python notebook. The analysis has yet to be validated on video of real performances.
+I used an AI-assisted Python notebook to explore whether movement features such as speed, joint angles and rhythm could distinguish salsa, rumba, cha-cha and samba. The data were simulated, so performance on real dancers remains untested.
 
-**Skills**  Python, exploratory analysis
+**Skills**  Python, scikit-learn, data visualization
 
-[Notebook](projects/Latin-Dance-Data-Science.ipynb)
+[Notebook](https://github.com/TracyX1a0/TracyX1a0/blob/main/projects/Latin-Dance-Data-Science.ipynb)
