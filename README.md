@@ -48,18 +48,18 @@ My work includes published research on generalized Narayana numbers and earlier 
 - Contributed to survey design and interpretation of 100+ responses about shopping experiences and sensory needs among people with disabilities.
 - Translated findings into recommendations for clearer signage, navigation support, accessible information, and retail design. Our team reached the China Thinks Big national final.
 
-## Additional research
+## Research projects
 
 ### [The Exploration into the Coefficient Patterns of Different Recursive Equations](https://github.com/TracyX1a0/Recurrence-Coefficients)
 
-*Pioneer mathematics research | July 2025*
+*Pioneer Mathematics Research | March–August 2025*
 
 - Explored coefficient patterns in polynomial expansions using Mathematica, beginning with Fibonacci numbers and the golden ratio.
 - Used recurrence relations and mathematical induction to generalize the patterns to other recursive sequences.
 
 ### [Causal Inference between Low Salaries and Fake News](https://github.com/TracyX1a0/Low-Salaries-and-Fake-News)
 
-*Yuanpei Young Scholars Program | Statistical research*
+*Yuanpei Young Scholars Program | October 2023–February 2024*
 
 - Investigated the association between compensation and the prevalence of fake news across ten media companies using regression in R.
-- Explored propensity scores and sensitivity analysis; assessed limitations from the small sample and potential confounders.
+- Explored propensity scores and sensitivity analysis, assessing limitations from the small sample and potential confounders.
