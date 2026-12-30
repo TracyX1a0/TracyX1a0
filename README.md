@@ -2,9 +2,13 @@
 
 ## About
 
-I am a Mathematics and Computer Science student at New York University's College of Arts and Science. I enjoy using mathematical modeling, data analysis and code to solve real problems.
+Hi, I am a Mathematics and Computer Science student at New York University's College of Arts and Science. I enjoy using mathematical modeling, data analysis and code to solve real problems, from studying recursive sequences to forecasting the environmental impact of high-performance computing and building assistive technology for people with visual impairments.
 
-My work includes published research on generalized Narayana numbers and earlier research on recurrence coefficients, browser-based workout history for RepRepo, computing energy and carbon-emission modeling, wearable assistive technology, and studies of accessible shopping and news credibility. I've also worked on AI and data applications at Yanfeng and project management at SAIC Motor. Outside class, I volunteer with the blind and visually impaired community.
+My mathematical research focuses on patterns in recurrence relations. Through Pioneer, I explored coefficient patterns in polynomial expansions using Mathematica and mathematical induction. I later co-authored “Self-Convolutions of Generalized Narayana Numbers” in The Fibonacci Quarterly with Greg Dresden and Guanzhang Zhou. I have also studied electricity demand and carbon emissions in a HiMCM team project that earned an Honorable Mention, and used regression in R to investigate the relationship between compensation and fake news.
+
+I enjoy building and testing practical applications. For Kiroween 2026, I developed RepRepo's Git-based workout history so users can compare exercise sessions in the browser. I designed and built SafeStep, a wearable obstacle-detection prototype with audio and vibration alerts, and helped conduct China Thinks Big survey research on shopping accessibility.
+
+I've worked on AI and data applications at Yanfeng and project management at SAIC Motor. Outside class, I've volunteered with the VIP Blind and Visually Impaired Program since September 2023, producing accessible audio materials, creating accessibility maps and tutoring children in English and mathematics.
 
 ## Projects and research
 
