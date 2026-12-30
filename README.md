@@ -20,13 +20,13 @@ A browser-based AI fitness coach with form checks, spoken feedback and Git-backe
 
 [Live demo](https://rep-repo.vercel.app/) · [Workout history pull request](https://github.com/TracyX1a0/RepRepo/pull/5)
 
-### [Self-Convolutions of Generalized Narayana Numbers](https://github.com/TracyX1a0/SelfConvolutionsOfGeneralizedNarayanaNumbers)
+### [Self-Convolutions of Generalized Narayana Numbers](https://github.com/TracyX1a0/Narayana-Self-Convolutions)
 
 Greg Dresden, Yuechen Xiao and Guanzhang Zhou | *The Fibonacci Quarterly*
 
 The paper derives a self-convolution identity for the classical Narayana sequence and generalizes it to the family of sequences defined by $R_n = R_{n-1} + R_{n-k}$.
 
-### [HPC Energy and Carbon-Emission Modeling](https://github.com/TracyX1a0/HPCEnergyAndCarbonEmissionModeling)
+### [HPC Energy and Carbon-Emission Modeling](https://github.com/TracyX1a0/HiMCM-Computing-Emissions)
 
 *HiMCM · Problem B · Team 15253 · Honorable Mention*
 
@@ -37,7 +37,7 @@ The 24-page team report models electricity demand and carbon emissions associate
 
 A wearable prototype using ultrasonic distance sensing to provide audio and vibration alerts. The design report documents the enclosure and control logic. Two videos demonstrate the wearable and the circuit.
 
-### [Sensory Marketing for Accessible Shopping](https://github.com/TracyX1a0/SensoryMarketingForAccessibleShopping)
+### [Sensory Marketing for Accessible Shopping](https://github.com/TracyX1a0/Accessible-Shopping)
 
 *China Thinks Big · National Final*
 
@@ -45,13 +45,13 @@ A survey and interview study of shopping experiences and sensory needs among peo
 
 ## Research projects
 
-### [The Exploration into the Coefficient Patterns of Different Recursive Equations](https://github.com/TracyX1a0/CoefficientPatternsOfDifferentRecursiveEquations)
+### [The Exploration into the Coefficient Patterns of Different Recursive Equations](https://github.com/TracyX1a0/Recurrence-Coefficients)
 
 *Pioneer Mathematics Research*
 
 The paper investigates how recurrence sequences appear in the coefficients of polynomial power expansions, beginning with Fibonacci numbers and the golden ratio and extending to Narayana and Tribonacci sequences.
 
-### [Causal Inference between Low Salaries and Fake News](https://github.com/TracyX1a0/CausalInferenceBetweenLowSalariesAndFakeNews)
+### [Causal Inference between Low Salaries and Fake News](https://github.com/TracyX1a0/Low-Salaries-and-Fake-News)
 
 *Yuanpei Young Scholars Program*
 
